@@ -3,7 +3,11 @@
 import sqlite3
 import os
 
-_PROJECT_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+_PROJECT_ROOT = os.path.dirname(
+    os.path.dirname(
+        os.path.dirname(os.path.abspath(__file__))
+    )
+)
 DB_PATH = os.path.join(_PROJECT_ROOT, "data", "smart_cooker.db")
 os.makedirs(os.path.dirname(DB_PATH), exist_ok=True)
 
